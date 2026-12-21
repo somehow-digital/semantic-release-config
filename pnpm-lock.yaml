@@ -190,7 +190,7 @@ importers:
     dependencies:
       conventional-changelog-conventionalcommits:
         specifier: ^10.0.0
-        version: 10.4.2
+        version: 10.4.3
     devDependencies:
       '@commitlint/cli':
         specifier: ^21.0.0
@@ -2433,8 +2433,8 @@ packages:
     resolution: {integrity: sha512-HdxRxuS8bBXVIuo4V82gvSwAXT0vYQUizrjs/izmPg5JdDstr8v8I5hduGL3iQbG+o310dUDxC4+LetuS5hu9w==}
     engines: {node: '>=22'}
 
-  conventional-changelog-conventionalcommits@10.4.2:
-    resolution: {integrity: sha512-kc3D84Ljlocr3NR2vvz0CNoaZAjHZq2T6dN61gsXB81jowO9nc1ucQr3xmVPnwfyfABWi3gf3eUbN0ZoF8/iHw==}
+  conventional-changelog-conventionalcommits@10.4.3:
+    resolution: {integrity: sha512-QdZaVUsgAa2TGNmpiUi+oIcqW/jL4q2N4hoG9z6qoTk7LRY7/+PLBeDEqkdVtXTan1LRF7utdp3tOONOkmb+6w==}
     engines: {node: '>=22'}
 
   conventional-changelog-writer@9.3.0:
@@ -4921,7 +4921,7 @@ snapshots:
   '@commitlint/config-conventional@21.3.0':
     dependencies:
       '@commitlint/types': 21.3.0
-      conventional-changelog-conventionalcommits: 10.4.2
+      conventional-changelog-conventionalcommits: 10.4.3
 
   '@commitlint/config-validator@21.3.0':
     dependencies:
@@ -5941,7 +5941,7 @@ snapshots:
     dependencies:
       '@semantic-release/core': 1.0.0(supports-color@11.0.0)
       conventional-changelog-angular: 9.4.0
-      conventional-changelog-conventionalcommits: 10.4.2
+      conventional-changelog-conventionalcommits: 10.4.3
       conventional-commits-filter: 6.0.1
       conventional-commits-parser: 7.1.4
       debug: 4.4.3(supports-color@11.0.0)
@@ -6026,7 +6026,7 @@ snapshots:
     dependencies:
       '@semantic-release/core': 1.0.0(supports-color@11.0.0)
       conventional-changelog-angular: 9.4.0
-      conventional-changelog-conventionalcommits: 10.4.2
+      conventional-changelog-conventionalcommits: 10.4.3
       conventional-changelog-writer: 9.3.0
       conventional-commits-filter: 6.0.1
       conventional-commits-parser: 7.1.4
@@ -6752,7 +6752,7 @@ snapshots:
     dependencies:
       '@conventional-changelog/template': 1.4.2
 
-  conventional-changelog-conventionalcommits@10.4.2:
+  conventional-changelog-conventionalcommits@10.4.3:
     dependencies:
       '@conventional-changelog/template': 1.4.2
 
